@@ -254,12 +254,13 @@
 <!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=toran1678&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" height="180" /> -->
 
 </div>
-
+<!--
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/toran1678/toran1678/output/pacman-contribution-graph-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/toran1678/toran1678/output/pacman-contribution-graph.svg">
     <img alt=" " src="https://raw.githubusercontent.com/toran1678/toran1678/output/pacman-contribution-graph.svg">
 </picture>
+-->
 
 <a href="https://github.com/devxb/gitanimals">
   <img src="https://render.gitanimals.org/farms/toran1678" width="1200" height="300"/>
@@ -274,10 +275,8 @@
 ### **Get in Touch**
 
 [![Blog](https://img.shields.io/badge/Blog-FF6B6B?style=for-the-badge&logo=firefox&logoColor=white)](https://toran1678.github.io/my-blog/)
-[![Resume](https://img.shields.io/badge/Resume-4C6EF5?style=for-the-badge&logo=readme&logoColor=white)](https://toran1678.github.io/resume/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:toran16784@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/toran1678)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/toran1678)
 <!--
 ### **What I'm Looking For**
 
